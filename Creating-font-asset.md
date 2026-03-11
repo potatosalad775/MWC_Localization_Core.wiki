@@ -4,9 +4,9 @@
 
 You don't really need to create a new font asset if your target language can be displayed using the original in-game fonts.  
 
-You can safely delete the (Korean) `font.unity3d` file from the Template, and it will automatically use the original in-game font.
+You can safely delete the (Korean) `font.unity3d` file from the Template, and it will automatically stick with the original fonts.
 
-This font replacement feature was originally designed for non-Latin languages (including CJK and Cyrillic), which cannot be displayed using original Latin characters.
+This font replacement feature was originally designed for non-Latin languages (including CJK and Cyrillic), which cannot be displayed using original Latin-only fonts.
 
 ## Setup Unity editor
 

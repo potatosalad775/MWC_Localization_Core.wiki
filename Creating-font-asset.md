@@ -1,3 +1,11 @@
+## Before Starting
+
+You don't really need to create a new font asset if your target language can be displayed using the original in-game fonts.  
+This font replacement feature was originally designed for non-Latin languages (including CJK and Cyrillic), which cannot be displayed using original Latin characters.
+
+`MWC_Localization_Core` mod works without `font.unity3d` asset bundle.  
+You can safely delete the (Korean) `font.unity3d` file from the Template, and it will automatically use the original in-game font.
+
 ## Setup Unity editor
 
 In order to create a working AssetBundle, you need to install Unity Editor `5.0.0f4` - the same exact version used in MSC & MWC game. The other (newer) version won't work.

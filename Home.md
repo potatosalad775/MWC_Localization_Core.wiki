@@ -45,4 +45,4 @@ New to the plugin? Read **[[Quick Start]]** first. It walks you from "I have the
 - [README](https://github.com/potatosalad775/MWC_Localization_Core/blob/main/README.md) — single-page overview on GitHub.
 - [NexusMods page](https://www.nexusmods.com/mywintercar/mods/197) — end-user download and release notes.
 - [GitHub Issues](https://github.com/potatosalad775/MWC_Localization_Core/issues) — bug reports and feature requests.
-- Shared translation spreadsheet — central place where translators across languages compare strings. Link is posted on the NexusMods page.
+- [Shared translation spreadsheet](https://docs.google.com/spreadsheets/d/1ZNTihmKPH3VMAXhyhty9jDmmzXz4qbWcfyJ1ZV2fbGY) — central place where translators across languages compare strings.

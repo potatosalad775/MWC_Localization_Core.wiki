@@ -16,6 +16,18 @@ pakkasta {0} astetta = 영하 {0} 도
 
 At runtime, when the game renders `PRICE TOTAL: 1234`, the plugin sees `1234` matches the `{0}` slot in `PRICE TOTAL: {0}` and produces `총 금액: 1234`. Same idea for `pakkasta -5 astetta` → `영하 -5 도`.
 
+This can also be useful for situations where the game generates a lot of similar lines with different values — for example, the "cigarettes left" counter that counts down from 20 to 0:
+```
+20 cigarettes left = 담배 20개비 남음
+19 cigarettes left = 담배 19개비 남음
+18 cigarettes left = 담배 18개비 남음
+...
+```
+That's a lot of lines to write by hand, but with a pattern you can fold these into single line with `{0}` and the plugin handles the rest.
+```
+{0} cigarettes left = 담배 {0}개비 남음
+```
+
 ## Rules of thumb
 
 1. **Keep every placeholder.** If the source has `{0}` and `{1}`, your translation needs both. Dropping one will leave the slot un-substituted.

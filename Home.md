@@ -34,7 +34,7 @@ New to the plugin? Read **[[Quick Start]]** first. It walks you from "I have the
 **Advanced**
 - [[Text Adjustments|text-adjustments]] — position, font size, spacing, width
 - [[Testing & Debugging|testing-and-debugging]] — F8 reload workflow and common issues
-- [[Creating font assetbundle|Creating-font-asset]]
+- [[Creating font assetbundle|creating-font-asset]]
 - [[Setting up development environment]]
 
 **Community**

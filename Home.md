@@ -1,6 +1,6 @@
 # MWC Localization Core Wiki
 
-MWC Localization Core is an [MSCLoader](https://www.nexusmods.com/mywintercar/mods/4) plugin for **My Winter Car** that turns the game's English text into your language without touching any game code. As a translator, you write a few plain `.txt` files and optionally ship a `fonts.unity3d` asset bundle; the plugin handles the rest at runtime.
+MWC Localization Core is an [MSCLoader](https://www.nexusmods.com/mywintercar/mods/3) plugin for **My Winter Car** that turns the game's English text into your language without touching any game code. As a translator, you write a few plain `.txt` files and optionally ship a `fonts.unity3d` asset bundle; the plugin handles the rest at runtime.
 
 This wiki is written for **translators and language-pack creators**. If you only want to play the game in a localized language, the relevant download is on [NexusMods](https://www.nexusmods.com/mywintercar/mods/197) — you do not need any of this.
 

@@ -5,7 +5,7 @@ This page gets you from zero to a single translated line in-game. Plan on about 
 ## Prerequisites
 
 1. **My Winter Car**, installed normally.
-2. **[MSCLoader for My Winter Car](https://www.nexusmods.com/mywintercar/mods/4)**, installed per its own instructions.
+2. **[MSCLoader for My Winter Car](https://www.nexusmods.com/mywintercar/mods/3)**, installed per its own instructions.
 
 > [!IMPORTANT]
 > If you previously used a BepInEx-based language pack (pre-v1.0.0), delete the entire `BepInEx/` folder from your game directory before installing MSCLoader. The two cannot coexist cleanly.

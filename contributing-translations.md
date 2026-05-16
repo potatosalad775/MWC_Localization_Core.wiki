@@ -4,9 +4,9 @@ A translation pack always has gaps. Some are sentences nobody noticed; some are 
 
 ## Where to share
 
-- **Shared translation spreadsheet.** Maintained collaboratively across languages — used to compare English source strings and identify missing entries. The current link is posted on the [NexusMods page](https://www.nexusmods.com/mywintercar/mods/197) and pinned in the project's GitHub README.
-- **GitHub issues.** [github.com/potatosalad775/MWC_Localization_Core/issues](https://github.com/potatosalad775/MWC_Localization_Core/issues) is for bugs in the plugin itself (a string the plugin won't translate even though the key is present, a sheet that flickers, a font that won't load). It's not the place for "please translate my language" — that's your own pack.
-- **Pull requests.** Welcome for plugin-side fixes: new FSM hooks, additional drift-tracked paths, parser improvements. See [[Setting up development environment]] for how to build.
+- **[Shared translation spreadsheet.](https://docs.google.com/spreadsheets/d/1ZNTihmKPH3VMAXhyhty9jDmmzXz4qbWcfyJ1ZV2fbGY)** Maintained collaboratively across languages — used to compare English source strings and identify missing entries.
+- **[GitHub issues.](https://github.com/potatosalad775/MWC_Localization_Core/issues)** This is for bugs in the plugin itself. It's not the place for "please translate my language" — that's your own pack.
+- **[Pull requests.](https://github.com/potatosalad775/MWC_Localization_Core/pulls)** Welcome for plugin-side fixes: new FSM hooks, additional drift-tracked paths, parser improvements. See [[Setting up development environment]] for how to build.
 
 ## Bundling the plugin with your language pack
 
@@ -14,7 +14,7 @@ You can ship `MWC_Localization_Core.dll` alongside your `.txt` files so end user
 
 A few asks if you do:
 
-- **Mention the source.** A line like *"Includes MWC Localization Core by potatosalad775"* with a link to this repo or the upstream NexusMods page is appreciated. The plugin updates independently of language packs, and pointing users back lets them grab fixes.
+- **Mention the source.** A line like *"Includes MWC Localization Core"* with a link to this repo or the upstream NexusMods page is appreciated. The plugin updates independently of language packs, and pointing users back lets them grab fixes.
 - **Note the plugin version you bundled.** Helps end users tell whether they need to update.
 - **Tell users to remove old BepInEx installs** if you're shipping a v1.x release that follows a v0.x BepInEx-era pack. Stale BepInEx folders cause hard-to-diagnose conflicts.
 

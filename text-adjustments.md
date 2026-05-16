@@ -98,18 +98,12 @@ GameObjectEquals(Sheets/Magazine/List)     = 0,-0.002,0
 
 The fastest way to write a correct condition is to read the actual GameObject path for the text you want to adjust:
 
-1. Install BepInEx (alongside MSCLoader is fine for development purposes — though end-users should run MSCLoader-only) or use a tool like **Developer Toolkit**.
-2. Open the in-game console / inspector and locate the GameObject hosting the problem text.
+1. Install **[Developer Toolset III](https://www.nexusmods.com/mywintercar/mods/186)**.
+2. Open the Developer Toolset inspector and locate the GameObject hosting the problem text.
 3. Copy the full path — for example `PERAPORTTI/ATMs/MoneyATM/Screen/InfoArea/Text`.
 4. Use it in a `Contains(...)` or `EndsWith(...)` clause.
 
 More details and other debug tactics live in [[Testing & Debugging|testing-and-debugging]].
-
-## A note on drifting sheets
-
-A small number of in-game sheets (the parts magazine product list is the canonical one) get their transform rewritten by the game while you're looking at them. Without intervention, any adjustment you make would drift back. The plugin keeps a small internal whitelist that re-pins these sheets each frame after an adjustment lands — `Sheets/Magazine/Products` is on that list out of the box.
-
-If you find a sheet that flickers despite your adjustment, that's almost certainly a new "drifting" target — open an issue on [GitHub](https://github.com/potatosalad775/MWC_Localization_Core/issues) with the path and a screenshot. It's a code-side change, not something you can configure.
 
 ## Reload
 

@@ -13,7 +13,7 @@
 **Advanced**
 - [[Text Adjustments|text-adjustments]]
 - [[Testing & Debugging|testing-and-debugging]]
-- [[Creating font assetbundle]]
+- [[Creating font assetbundle|creating-font-asset]]
 - [[Setting up development environment]]
 
 **Community**

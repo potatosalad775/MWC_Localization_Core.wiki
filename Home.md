@@ -14,7 +14,7 @@ New to the plugin? Read **[[Quick Start]]** first. It walks you from "I have the
 - **Configurable fonts** — map each original game font to a custom font asset for proper non-Latin rendering (Korean, Japanese, Chinese, Cyrillic, etc.).
 - **Per-path text adjustments** — nudge position, size, line spacing, or width for individual UI elements when translated text doesn't fit.
 - **Live reload** — press **F8** in-game to reload every translation file and font mapping without restarting.
-- **Magazine and teletext support** — special handling for the Yellow Pages classified magazine and TV teletext pages, which the game otherwise overwrites every frame.
+- **Magazine and teletext support** — special handling for the classifieds magazine and TV teletext pages, which the game otherwise overwrites every frame.
 - **My Summer Car compatibility** — re-use your existing MSC translation file as a base, then override anything MWC-specific.
 - **Mod content slot** — keep mod-specific lines in a separate file so they don't clutter the main translation.
 
@@ -26,7 +26,7 @@ New to the plugin? Read **[[Quick Start]]** first. It walks you from "I have the
 **Translation files**
 - [[Configuration|config-txt]] — `config.txt`
 - [[translate.txt|translate-txt]] — main UI translations
-- [[translate_magazine.txt|translate-magazine-txt]] — Yellow Pages magazine
+- [[translate_magazine.txt|translate-magazine-txt]] — classifieds magazines
 - [[translate_teletext.txt|translate-teletext-txt]] — TV teletext and chat
 - [[Optional Translation Files|optional-translation-files]] — `translate_msc.txt`, `translate_mod.txt`
 - [[Translation Patterns|translation-patterns]] — `{0}` / `{1}` placeholders

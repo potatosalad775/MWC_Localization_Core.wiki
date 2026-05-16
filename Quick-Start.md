@@ -12,14 +12,14 @@ This page gets you from zero to a single translated line in-game. Plan on about 
 
 ## Step 1 — Get the template
 
-Download the shipping template from the [GitHub releases page](https://github.com/potatosalad775/MWC_Localization_Core/releases) (it's the same archive end-users install — a Korean reference pack you'll edit into your own language). It contains:
+Download the shipping template from the [NexusMods page](https://www.nexusmods.com/mywintercar/mods/197) (it's the same archive end-users install — a Korean reference pack you'll edit into your own language). It contains:
 
 ```
 Assets/
 └── MWC_Localization_Core/
     ├── config.txt                  Language configuration
     ├── translate.txt               Main UI translations
-    ├── translate_magazine.txt      Yellow Pages magazine
+    ├── translate_magazine.txt      classifiedss magazine
     ├── translate_teletext.txt      TV teletext and chat
     ├── translate_msc.txt           Optional: My Summer Car base
     ├── translate_mod.txt           Optional: mod content
@@ -88,7 +88,7 @@ If the text didn't change, see [[Testing & Debugging|testing-and-debugging]] for
 ## Step 6 — Where to go next
 
 - [[translate.txt|translate-txt]] — the main translation file, line-by-line format reference.
-- [[translate_magazine.txt|translate-magazine-txt]] — Yellow Pages keyword pool and the price/phone line.
+- [[translate_magazine.txt|translate-magazine-txt]] — classifieds magazine keyword pool and the price/phone line.
 - [[translate_teletext.txt|translate-teletext-txt]] — TV teletext and chat (the file with section headers).
 - [[Optional Translation Files|optional-translation-files]] — re-use an MSC translation as a base, or split mod lines into `translate_mod.txt`.
 - [[Translation Patterns|translation-patterns]] — what to do with `{0}` / `{1}` placeholders.

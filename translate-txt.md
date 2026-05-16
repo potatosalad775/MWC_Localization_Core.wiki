@@ -96,6 +96,6 @@ If your translated text is too long, sits at the wrong position, or renders at a
 
 ## Related files
 
-- [[translate_magazine.txt|translate-magazine-txt]] — Yellow Pages classified magazine. Different file because of how the game randomizes and overwrites those lines.
+- [[translate_magazine.txt|translate-magazine-txt]] — classifieds magazine. Different file because of how the game randomizes and overwrites those lines.
 - [[translate_teletext.txt|translate-teletext-txt]] — TV teletext and chat. Different file because of category-ordered news pages and FSM-side overwrites.
 - [[Optional Translation Files|optional-translation-files]] — `translate_msc.txt` (MSC base) and `translate_mod.txt` (mod content).

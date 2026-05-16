@@ -48,7 +48,7 @@ BLUEHIGD = D2Coding
 
 If the `[FONTS]` section is missing, empty, or `fonts.unity3d` doesn't load, the plugin falls back to the default in-game fonts. That's fine for Latin-script languages.
 
-For some screens that are heavy on the original font even when no translation matches (teletext display, the computer POS, the unemployment letter, rally/service sheets, Yellow Pages, TV graphics), the plugin force-applies the mapped font anyway so the layout stays consistent. You don't have to configure anything for that — it just happens for paths the plugin knows about internally.
+For some screens that are heavy on the original font even when no translation matches (teletext display, the computer POS, the unemployment letter, rally/service sheets, classifieds magazine, TV graphics), the plugin force-applies the mapped font anyway so the layout stays consistent. You don't have to configure anything for that — it just happens for paths the plugin knows about internally.
 
 ## `[POSITION_ADJUSTMENTS]`
 

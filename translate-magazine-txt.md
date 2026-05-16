@@ -1,6 +1,6 @@
-# translate_magazine.txt — Yellow Pages magazine
+# translate_magazine.txt — classifieds magazine
 
-The Yellow Pages classified magazine (the Finnish "PIKKULAINEN"-style parts magazine) is special: the game shuffles its ads from comma-separated keyword pools and rebuilds the price/phone line every time you open the screen. Doing that work in the normal `translate.txt` file would either lose the randomization or collide with other translations.
+The classifieds magazine (the Finnish "PIKKULAINEN"-style parts magazine) is special: the game shuffles its ads from comma-separated keyword pools and rebuilds the price/phone line every time you open the screen. Doing that work in the normal `translate.txt` file would either lose the randomization or collide with other translations.
 
 `translate_magazine.txt` exists to keep all of that contained.
 

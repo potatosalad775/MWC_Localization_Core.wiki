@@ -24,7 +24,7 @@ Older configs included a `UNICODE_RANGES = …` line. The plugin no longer reads
 
 ## `[FONTS]` — font mapping
 
-If you ship a `fonts.unity3d` bundle (see [[Creating font assetbundle]]), this section tells the plugin which custom font to substitute for each game font:
+If you ship a `fonts.unity3d` bundle (see [[Creating font assetbundle|creating-font-asset]]), this section tells the plugin which custom font to substitute for each game font:
 
 ```ini
 [FONTS]

@@ -14,6 +14,7 @@
 - [[Text Adjustments|text-adjustments]]
 - [[Testing & Debugging|testing-and-debugging]]
 - [[Creating font assetbundle|creating-font-asset]]
+- [[Creating texture pack|creating-texture-pack]]
 - [[Setting up development environment]]
 
 **Community**
